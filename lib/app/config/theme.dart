@@ -83,13 +83,13 @@ class AppThemeData {
 
   /// light theme
   static const ColorScheme lightColorScheme = ColorScheme(
-    primary: ColorsApp.secondary,
-    //primaryContainer: Color(0xFF1CDEC9),
+    primary: ColorsApp.primary,
+    primaryContainer: ColorsApp.textPrimary,
     secondary: ColorsApp.secondary,
     //secondaryContainer: Color(0xFF451B6F),
     background: ColorsApp.background,
     surface: ColorsApp.surface,
-    onBackground: ColorsApp.backgroundDark, // White with 0.05 opacity
+    onBackground: ColorsApp.textPrimary, // White with 0.05 opacity
     error: ColorsApp.error,
     onError: ColorsApp.error,
     onPrimary: ColorsApp.primary,
